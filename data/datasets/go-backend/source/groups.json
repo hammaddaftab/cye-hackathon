@@ -1,0 +1,105 @@
+{
+  "groups": [
+    {
+      "id": "grp_fast_clear",
+      "jobId": "job-go-backend",
+      "parentId": null,
+      "name": "Fast-Clear Tier",
+      "description": "Candidates meeting all knockout criteria: min experience, required skills, and budget."
+    },
+    {
+      "id": "grp_sub_immediate",
+      "jobId": "job-go-backend",
+      "parentId": "grp_fast_clear",
+      "name": "Immediate Interview",
+      "description": "Candidates ready for technical round scheduling with 0 negotiation or notice flags."
+    },
+    {
+      "id": "grp_under_review",
+      "jobId": "job-go-backend",
+      "parentId": null,
+      "name": "Under Review / Negotiation",
+      "description": "High-potential candidates requiring compensation, notice period, or location alignment."
+    },
+    {
+      "id": "grp_sub_logistics",
+      "jobId": "job-go-backend",
+      "parentId": "grp_under_review",
+      "name": "Logistics Exceptions",
+      "description": "Salary expectation above standard band or notice duration > 30 days."
+    },
+    {
+      "id": "grp_full_stack_core",
+      "jobId": "job-go-backend",
+      "parentId": null,
+      "name": "Backend Core (Go & Cloud)",
+      "description": "Candidates with proven demonstrated Go, microservices, and cloud/distributed systems production experience."
+    }
+  ],
+  "memberships": [
+    {
+      "groupId": "grp_fast_clear",
+      "candidateId": "cand_tariq"
+    },
+    {
+      "groupId": "grp_fast_clear",
+      "candidateId": "cand_hamza_gem"
+    },
+    {
+      "groupId": "grp_fast_clear",
+      "candidateId": "cand_zainab_misses_pref"
+    },
+    {
+      "groupId": "grp_sub_immediate",
+      "candidateId": "cand_tariq"
+    },
+    {
+      "groupId": "grp_sub_immediate",
+      "candidateId": "cand_hamza_gem"
+    },
+    {
+      "groupId": "grp_sub_immediate",
+      "candidateId": "cand_zainab_misses_pref"
+    },
+    {
+      "groupId": "grp_under_review",
+      "candidateId": "cand_saad_stuffer"
+    },
+    {
+      "groupId": "grp_under_review",
+      "candidateId": "cand_bilal_adjacent"
+    },
+    {
+      "groupId": "grp_under_review",
+      "candidateId": "cand_ayesha_silent"
+    },
+    {
+      "groupId": "grp_under_review",
+      "candidateId": "cand_omer_mixed"
+    },
+    {
+      "groupId": "grp_sub_logistics",
+      "candidateId": "cand_farhan_out_of_band"
+    },
+    {
+      "groupId": "grp_sub_logistics",
+      "candidateId": "cand_ayesha_silent"
+    },
+    {
+      "groupId": "grp_full_stack_core",
+      "candidateId": "cand_tariq"
+    },
+    {
+      "groupId": "grp_full_stack_core",
+      "candidateId": "cand_hamza_gem"
+    },
+    {
+      "groupId": "grp_full_stack_core",
+      "candidateId": "cand_farhan_out_of_band"
+    },
+    {
+      "groupId": "grp_full_stack_core",
+      "candidateId": "cand_zainab_misses_pref"
+    }
+  ]
+}

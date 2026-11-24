@@ -1,0 +1,101 @@
+{
+  "id": "job-go-backend",
+  "title": "Backend Engineer (Go)",
+  "department": "Engineering",
+  "location": "Islamabad, Pakistan (Hybrid)",
+  "employmentType": "full-time",
+  "description": "We run the order-routing and settlement backend for a growing logistics platform. You will own Go services end to end: API design, PostgreSQL schema evolution, and containerised deployments, working with a small team in Islamabad on a hybrid schedule. We care more about what you shipped and what it changed than about how many tools you list.",
+  "seniority_level": "Mid-Senior",
+  "skills_required": [
+    {
+      "active": true,
+      "skill": "go",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "postgresql",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "docker",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "rest api",
+      "blocking": true
+    }
+  ],
+  "skills_preferred": [
+    {
+      "active": true,
+      "skill": "linux",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "kubernetes",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "amazon web services",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "redis",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "grpc",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "apache kafka",
+      "blocking": false
+    }
+  ],
+  "min_experience": {
+    "active": true,
+    "years": 4,
+    "blocking": true
+  },
+  "education_min": {
+    "active": true,
+    "degree_level": "bachelors",
+    "field": "Computer Science",
+    "blocking": false
+  },
+  "location_requirement": {
+    "active": true,
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "blocking": false
+  },
+  "work_mode": {
+    "active": false,
+    "mode": "hybrid",
+    "blocking": false
+  },
+  "compensation_band": {
+    "active": true,
+    "min": 300000,
+    "max": 450000,
+    "currency": "PKR",
+    "blocking": true
+  },
+  "max_notice_period": {
+    "active": true,
+    "value": 30,
+    "unit": "days",
+    "blocking": true
+  },
+  "status": "active",
+  "createdAt": "2026-08-28T10:00:00.000Z",
+  "updatedAt": "2026-08-28T10:00:00.000Z"
+}
