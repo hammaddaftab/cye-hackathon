@@ -1,0 +1,101 @@
+{
+  "id": "job-grad-ai-swe",
+  "title": "AI / ML & Full-Stack Software Engineer",
+  "department": "Applied AI & Product Engineering",
+  "location": "Islamabad / Lahore, Pakistan (Hybrid)",
+  "employmentType": "full-time",
+  "description": "Hiring top graduating BS Computer Science engineers to build production AI/ML systems (LLMs, RAG, computer vision, predictive modeling) and full-stack web/mobile products. All candidates meet the baseline BS CS degree requirement; we seek standout research depth, quantified engineering impact, complex system builds, and selective lab or international experience.",
+  "seniority_level": "Entry-Level / Junior (0-1 yrs)",
+  "skills_required": [
+    {
+      "active": true,
+      "skill": "python",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "machine learning",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "react",
+      "blocking": true
+    },
+    {
+      "active": true,
+      "skill": "sql",
+      "blocking": true
+    }
+  ],
+  "skills_preferred": [
+    {
+      "active": true,
+      "skill": "pytorch",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "tensorflow",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "fastapi",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "next.js",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "node.js",
+      "blocking": false
+    },
+    {
+      "active": true,
+      "skill": "docker",
+      "blocking": false
+    }
+  ],
+  "min_experience": {
+    "active": true,
+    "years": 0,
+    "blocking": true
+  },
+  "education_min": {
+    "active": true,
+    "degree_level": "bachelors",
+    "field": "Computer Science",
+    "blocking": false
+  },
+  "location_requirement": {
+    "active": true,
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "blocking": false
+  },
+  "work_mode": {
+    "active": false,
+    "mode": "hybrid",
+    "blocking": false
+  },
+  "compensation_band": {
+    "active": true,
+    "min": 120000,
+    "max": 220000,
+    "currency": "PKR",
+    "blocking": false
+  },
+  "max_notice_period": {
+    "active": true,
+    "value": 30,
+    "unit": "days",
+    "blocking": false
+  },
+  "status": "active",
+  "createdAt": "2026-10-20T10:00:00.000Z",
+  "updatedAt": "2026-10-20T10:00:00.000Z"
+}
