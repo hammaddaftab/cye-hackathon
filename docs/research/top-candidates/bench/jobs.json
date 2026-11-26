@@ -1,0 +1,57 @@
+{
+  "ai-ml-genai": {
+    "id": "job-ai-ml-genai",
+    "title": "Senior AI / ML & GenAI Engineer",
+    "department": "Applied AI",
+    "location": "Lahore / Islamabad (Hybrid)",
+    "seniority_level": "Senior",
+    "description": "We are hiring a Senior AI/ML Engineer to architect production LLM and multi-agent RAG pipelines, deploy custom predictive and computer vision models, and drive measurable client and product impact across enterprise workflows.",
+    "min_experience_years": 3,
+    "skills_required": ["Python", "LangChain", "RAG", "FastAPI"],
+    "skills_preferred": ["LangGraph", "AWS Bedrock", "AWS SageMaker", "MLflow", "vLLM", "TensorFlow"]
+  },
+  "j1-oracle-migration": {
+    "id": "job-j1-oracle-migration",
+    "title": "Senior Backend Engineer (Core Database & Legacy Migration)",
+    "department": "Platform Engineering",
+    "location": "Islamabad, Pakistan",
+    "seniority_level": "Senior",
+    "description": "We are moving our core transactional monolith off a legacy Oracle database onto partitioned PostgreSQL and Go microservices without downtime. You will own schema migration, transactional consistency, and query performance.",
+    "min_experience_years": 4,
+    "skills_required": ["Go", "PostgreSQL", "Docker", "REST API"],
+    "skills_preferred": ["Oracle", "Zero-Downtime Migration", "Redis", "Linux"]
+  },
+  "j2-fintech-compliance": {
+    "id": "job-j2-fintech-compliance",
+    "title": "Fintech Settlement & Compliance Backend Engineer",
+    "department": "Payments & Ledger",
+    "location": "Karachi / Islamabad",
+    "seniority_level": "Mid-Senior",
+    "description": "Build high-integrity payment settlement ledgers, idempotent reconciliation workers for Raast/1Link rails, and automated regulatory reporting pipelines.",
+    "min_experience_years": 4,
+    "skills_required": ["Go", "PostgreSQL", "REST API", "Docker"],
+    "skills_preferred": ["Kafka", "gRPC", "Redis", "Financial Ledgers"]
+  },
+  "j3-high-scale-go": {
+    "id": "job-j3-high-scale-go",
+    "title": "High-Scale Go Platform Engineer",
+    "department": "Core Infrastructure",
+    "location": "Islamabad, Pakistan",
+    "seniority_level": "Senior",
+    "description": "Architect ultra-low-latency, high-throughput Go dispatch and routing services sustaining >10,000 requests/sec with strict p99 latency SLAs.",
+    "min_experience_years": 4,
+    "skills_required": ["Go", "PostgreSQL", "Docker", "REST API"],
+    "skills_preferred": ["gRPC", "Apache Kafka", "Kubernetes", "Redis"]
+  },
+  "j4-voice-ai": {
+    "id": "job-j4-voice-ai",
+    "title": "Speech & Voice AI Engineer",
+    "department": "Voice AI",
+    "location": "Lahore, Pakistan (Remote)",
+    "seniority_level": "Mid-Senior",
+    "description": "Build low-latency multilingual and Urdu speech-to-text and conversational voice AI pipelines for regional enterprise customers.",
+    "min_experience_years": 2,
+    "skills_required": ["Python", "PyTorch", "FastAPI"],
+    "skills_preferred": ["Speech-to-Text", "Urdu NLP", "Transformers", "Docker"]
+  }
+}
