@@ -1,0 +1,347 @@
+{
+  "job_id": "grad-ai-swe",
+  "job_title": "AI / ML & Full-Stack Software Engineer (Graduate / Entry-Level)",
+  "source_mode": "raw",
+  "citation_style": "free_text_quote",
+  "order_mode": "canonical",
+  "candidate_order": [
+    "cand_01_muhammad_khizer_tariq",
+    "cand_02_umer_tariq",
+    "cand_03_abdullah_aleem",
+    "cand_04_mujtaba_shafqat",
+    "cand_05_ali_murad",
+    "cand_06_hasib_aslam",
+    "cand_07_haram_nasir",
+    "cand_08_muhammad_rouhan_faisal",
+    "cand_09_hafiz_ahmed_hassan_chohan",
+    "cand_10_muhammad_aleem_siddique_khan",
+    "cand_11_muhammad_ahad_sajjad",
+    "cand_12_iqra_rasool",
+    "cand_13_muhammad_uzair_khan",
+    "cand_14_jatindar_kumar_mamnani",
+    "cand_15_abdul_basit",
+    "cand_16_mehar_ali_ahmed",
+    "cand_17_ghulam_hussain_khan_sherwani",
+    "cand_18_abdul_rehman",
+    "cand_19_abdullah_khan",
+    "cand_20_ali_awais_safdar",
+    "cand_21_prithvi_raj",
+    "cand_22_mariam_babar_khan",
+    "cand_23_muhammad_zaeem_khalid",
+    "cand_24_abdullah_saim",
+    "cand_25_muhammad_abdullah",
+    "cand_26_mohammad_irfan",
+    "cand_27_muhammad_taha_mukhtar",
+    "cand_28_umama_zainab",
+    "cand_29_abdul_ahad_qureshi",
+    "cand_30_wahaj_ahmad_butt"
+  ],
+  "stage0": {
+    "executed": false,
+    "totalInputCandidates": 30,
+    "viableCount": 30,
+    "knockedOutCount": 0,
+    "knockedOutCandidates": []
+  },
+  "pool_stats": {
+    "contenderCount": 30,
+    "jobSpecTokensApprox": 206,
+    "digestsTokensApprox": 19957,
+    "promptTokensApprox": 21264,
+    "perCandidateTokens": [
+      {
+        "candidateId": "cand_01_muhammad_khizer_tariq",
+        "approxTokens": 460
+      },
+      {
+        "candidateId": "cand_02_umer_tariq",
+        "approxTokens": 304
+      },
+      {
+        "candidateId": "cand_03_abdullah_aleem",
+        "approxTokens": 836
+      },
+      {
+        "candidateId": "cand_04_mujtaba_shafqat",
+        "approxTokens": 410
+      },
+      {
+        "candidateId": "cand_05_ali_murad",
+        "approxTokens": 746
+      },
+      {
+        "candidateId": "cand_06_hasib_aslam",
+        "approxTokens": 813
+      },
+      {
+        "candidateId": "cand_07_haram_nasir",
+        "approxTokens": 371
+      },
+      {
+        "candidateId": "cand_08_muhammad_rouhan_faisal",
+        "approxTokens": 824
+      },
+      {
+        "candidateId": "cand_09_hafiz_ahmed_hassan_chohan",
+        "approxTokens": 743
+      },
+      {
+        "candidateId": "cand_10_muhammad_aleem_siddique_khan",
+        "approxTokens": 327
+      },
+      {
+        "candidateId": "cand_11_muhammad_ahad_sajjad",
+        "approxTokens": 848
+      },
+      {
+        "candidateId": "cand_12_iqra_rasool",
+        "approxTokens": 883
+      },
+      {
+        "candidateId": "cand_13_muhammad_uzair_khan",
+        "approxTokens": 250
+      },
+      {
+        "candidateId": "cand_14_jatindar_kumar_mamnani",
+        "approxTokens": 890
+      },
+      {
+        "candidateId": "cand_15_abdul_basit",
+        "approxTokens": 692
+      },
+      {
+        "candidateId": "cand_16_mehar_ali_ahmed",
+        "approxTokens": 708
+      },
+      {
+        "candidateId": "cand_17_ghulam_hussain_khan_sherwani",
+        "approxTokens": 530
+      },
+      {
+        "candidateId": "cand_18_abdul_rehman",
+        "approxTokens": 795
+      },
+      {
+        "candidateId": "cand_19_abdullah_khan",
+        "approxTokens": 495
+      },
+      {
+        "candidateId": "cand_20_ali_awais_safdar",
+        "approxTokens": 980
+      },
+      {
+        "candidateId": "cand_21_prithvi_raj",
+        "approxTokens": 863
+      },
+      {
+        "candidateId": "cand_22_mariam_babar_khan",
+        "approxTokens": 890
+      },
+      {
+        "candidateId": "cand_23_muhammad_zaeem_khalid",
+        "approxTokens": 742
+      },
+      {
+        "candidateId": "cand_24_abdullah_saim",
+        "approxTokens": 790
+      },
+      {
+        "candidateId": "cand_25_muhammad_abdullah",
+        "approxTokens": 547
+      },
+      {
+        "candidateId": "cand_26_mohammad_irfan",
+        "approxTokens": 368
+      },
+      {
+        "candidateId": "cand_27_muhammad_taha_mukhtar",
+        "approxTokens": 673
+      },
+      {
+        "candidateId": "cand_28_umama_zainab",
+        "approxTokens": 885
+      },
+      {
+        "candidateId": "cand_29_abdul_ahad_qureshi",
+        "approxTokens": 527
+      },
+      {
+        "candidateId": "cand_30_wahaj_ahmad_butt",
+        "approxTokens": 763
+      }
+    ]
+  },
+  "pool_summary": "The pool separates into a broad baseline of web-development and coursework profiles, a stronger group with substantial full-stack builds, and a small top tier combining research depth, measurable outcomes, and selective external exposure. The most differentiated candidates demonstrate both technically sophisticated AI systems and the ability to integrate them into usable, scalable products.",
+  "axes": [
+    {
+      "axis_id": "axis_1",
+      "label": "Published Research Depth",
+      "category": "domain_and_architecture",
+      "rationale": "This role explicitly prioritizes research depth across LLMs, RAG, computer vision, and predictive modeling. Candidates who have published, contributed to funded research, or used rigorous evaluation methods stand apart from applicants listing only coursework or generic AI projects.",
+      "strong_criteria": "Published or publication-bound research, or a substantial lab project, involving a novel method, advanced model/system design, and explicit evaluation or benchmark results.",
+      "moderate_criteria": "Meaningful research-intern or lab experience, literature-informed implementation, or an advanced AI project without publication or detailed evaluation evidence.",
+      "estimated_pool_prevalence": "8/30 candidates",
+      "supporting_claims": [
+        {
+          "candidate_id": "cand_25_muhammad_abdullah",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: FUSIONRAG: Enhancing Regulatory Document Analysis",
+          "evidence_span": "Published at COLING 2025. Developed FUSIONRAG, combining OpenAI embeddings, BM25, FAISS, and Rank-Fusion for improved regulatory information retrieval and answer generation."
+        },
+        {
+          "candidate_id": "cand_27_muhammad_taha_mukhtar",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: Deutsches Forschungszentrum für Künstliche Intelligenz",
+          "evidence_span": "Engineered a semi-supervised model for detecting informal settlements using remote sensing. Applied techniques like FixMatch, domain adaptation between cities and pseudo-label refinement via SAM2."
+        },
+        {
+          "candidate_id": "cand_14_jatindar_kumar_mamnani",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: A Video Based Multi-Task Learning Model for Autonomous Driving",
+          "evidence_span": "Achieved 82.4% mIoU on the VIL-100 validation set for lane segmentation."
+        }
+      ]
+    },
+    {
+      "axis_id": "axis_2",
+      "label": "End-to-End System Complexity",
+      "category": "scale_and_impact",
+      "rationale": "The position requires engineers who can move beyond models and build production-oriented web or mobile systems. Complex applications with real-time communication, authentication, persistence, integrations, and scalability evidence are more predictive of entry-level product engineering readiness than isolated frontend projects.",
+      "strong_criteria": "Built or materially contributed to a complete multi-component system involving real-time features or external integrations, authentication, persistent data, and evidence of concurrency, deployment, or operational scale.",
+      "moderate_criteria": "Completed a functional full-stack application with frontend, backend, database, and standard authentication or CRUD workflows, but limited evidence of scale or operational complexity.",
+      "estimated_pool_prevalence": "10/30 candidates",
+      "supporting_claims": [
+        {
+          "candidate_id": "cand_08_muhammad_rouhan_faisal",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: Chat Application",
+          "evidence_span": "Developed a real-time chat application using the MERN stack (MongoDB, Express, React, Node.js) to facilitate communication for up to 100 concurrent users."
+        },
+        {
+          "candidate_id": "cand_05_ali_murad",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: Generic Builder",
+          "evidence_span": "A React and React Flow-based workflow editor enabling users to create, edit, and visualize flows with customizable nodes, drag-and-drop editing, real-time updates, and state persistence."
+        },
+        {
+          "candidate_id": "cand_29_abdul_ahad_qureshi",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: Wilspun Technical Services",
+          "evidence_span": "Developing a scalable management system targeted for 100+ daily users."
+        }
+      ]
+    },
+    {
+      "axis_id": "axis_3",
+      "label": "Measured Applied Outcomes",
+      "category": "spiky_excellence",
+      "rationale": "The strongest applicants quantify model quality or user and operational impact rather than describing implementations only. Measured outcomes are especially valuable for this role because they indicate experimentation discipline and an ability to connect engineering work to product or system performance.",
+      "strong_criteria": "Reports a concrete, attributable outcome with a defined metric, dataset, baseline or usage context—for example model accuracy/F1/mIoU, measured efficiency improvement, or validated user impact.",
+      "moderate_criteria": "Includes at least one reported metric or performance claim, but with limited methodological context, unclear attribution, or primarily project-level validation.",
+      "estimated_pool_prevalence": "7/30 candidates",
+      "supporting_claims": [
+        {
+          "candidate_id": "cand_19_abdullah_khan",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: Communication Systems and Network Lab",
+          "evidence_span": "Developed a machine learning model using Polynomial Regression to predict battery life cycles for UAVs in disaster management applications, improving predictive accuracy by 23% as measured by a custom dataset from 29 flights."
+        },
+        {
+          "candidate_id": "cand_30_wahaj_ahmad_butt",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: Emotion-Based Music Recognition System",
+          "evidence_span": "Utilized the FER2013Plus dataset for emotion recognition and ResNet50 as the base CNN model, achieving an 82.7% accuracy."
+        },
+        {
+          "candidate_id": "cand_06_hasib_aslam",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: TUKL",
+          "evidence_span": "Developed a Cat and Dog Classifier with 98% accuracy worked on Document AI."
+        }
+      ]
+    },
+    {
+      "axis_id": "axis_4",
+      "label": "Selective External Exposure",
+      "category": "pedigree_and_environment",
+      "rationale": "The pool contains many university projects, but only a smaller subset has worked in selective international labs, major research programs, or globally visible open-source settings. Such environments provide stronger evidence of collaboration, engineering standards, and ability to contribute beyond a classroom context.",
+      "strong_criteria": "Substantive contribution in a selective international lab, funded research program, Google Summer of Code, major open-source project, or internationally supervised research setting, with a concrete technical deliverable.",
+      "moderate_criteria": "Short international exchange, overseas internship, or external lab affiliation with some technical participation but limited evidence of ownership or deliverables.",
+      "estimated_pool_prevalence": "5/30 candidates",
+      "supporting_claims": [
+        {
+          "candidate_id": "cand_27_muhammad_taha_mukhtar",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: Google Summer of Code -- CVAT.ai",
+          "evidence_span": "Improved the CVAT platform by adding a user-configurable shortcut system, enhancing annotation efficiency. Tested new shortcut features with Cypress, achieving 100% test coverage. Contributed to integrating Meta’s SAM into CVAT.ai’s codebase beyond the program’s scope."
+        },
+        {
+          "candidate_id": "cand_24_abdullah_saim",
+          "ref_id": "direct_quote",
+          "digest_line": "Work: NUSTIAN USA International Summer Research Internship Program",
+          "evidence_span": "Collaborated with Prof. Zubair Shafique from UC Davis on the project “A Graph-based ML Approach to Detecting JavaScript-based Online Tracking.”"
+        },
+        {
+          "candidate_id": "cand_20_ali_awais_safdar",
+          "ref_id": "paraphrase",
+          "digest_line": "Work & Internship Experience",
+          "evidence_span": "Held research or engineering experiences at Nanyang Technological University in Singapore, HPC Lab-SEECS, Radar Research Lab, Vision Architech, CarbonTeq, and a remote U.S. organization."
+        },
+        {
+          "candidate_id": "cand_06_hasib_aslam",
+          "ref_id": "direct_quote",
+          "digest_line": "Education",
+          "evidence_span": "Semester Exchange Program Linnaeus University, Passed With Distinction (2023)."
+        }
+      ]
+    },
+    {
+      "axis_id": "axis_5",
+      "label": "AI-to-Product Bridge",
+      "category": "domain_and_architecture",
+      "rationale": "This role is unusually broad: the engineer must build AI/ML capabilities and deliver full-stack products around them. Candidates who connect retrieval, multimodal models, or predictive systems to APIs and usable applications are more differentiated than candidates who demonstrate only web development or only offline modeling.",
+      "strong_criteria": "Built an AI capability and exposed it through a usable application, API, or product workflow, with evidence of integration across model, backend, and frontend or user-facing behavior.",
+      "moderate_criteria": "Demonstrates either a substantive AI model/project or a full-stack application with limited evidence that the two were integrated end to end.",
+      "estimated_pool_prevalence": "8/30 candidates",
+      "supporting_claims": [
+        {
+          "candidate_id": "cand_08_muhammad_rouhan_faisal",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: Research on FusionRAG – NUST Alpha at RIRAG 2025",
+          "evidence_span": "Contributed to the development of FusionRAG, a Retrieval-Augmented Generation (RAG) system designed to enhance regulatory document retrieval and question answering. Integrated OpenAI embeddings, BM25, FAISS, and a custom rank fusion strategy."
+        },
+        {
+          "candidate_id": "cand_14_jatindar_kumar_mamnani",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: Prompt-No-Code Website Assistant",
+          "evidence_span": "Developed an AI-powered no-code chatbot assistant that extracts contextual insights from website URLs for automated responses. Engineered an LLM-driven chatbot system using FastAPI, enabling real-time, context-aware user interactions."
+        },
+        {
+          "candidate_id": "cand_20_ali_awais_safdar",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: PATHVQA-VGG19-BERT-ATTENTION",
+          "evidence_span": "Developed a medical Visual Question Answering (VQA) system utilizing VGG-19 for image feature extraction and BERT for textual question processing. Created an interactive web interface."
+        },
+        {
+          "candidate_id": "cand_16_mehar_ali_ahmed",
+          "ref_id": "direct_quote",
+          "digest_line": "Projects: LandUseAI Advisor",
+          "evidence_span": "A Gemini-powered chatbot that delivers personalized land-use recommendations using a Retrieval-Augmented Generation (RAG) approach."
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Axis 'Published Research Depth' free-text citation on 'cand_20_ali_awais_safdar' failed verification (hallucination: Direct quote not found in resume or numbers were altered.): \"Authored a research paper focusing on integrating machine learning techniques with Ant Col...\"",
+    "Axis 'End-to-End System Complexity' free-text citation on 'cand_21_prithvi_raj' failed verification (minor_distortion: Model claimed this was a direct quote, but altered words or paraphrased.): \"Built a Notion-inspired platform using Next.js, enabling real-time collaborative document ...\"",
+    "Axis 'Measured Applied Outcomes' free-text citation on 'cand_11_muhammad_ahad_sajjad' failed verification (hallucination: Direct quote not found in resume or numbers were altered.): \"Designed and developed an embedded kiosk and mobile app for wellness monitoring using neur...\""
+  ],
+  "usage": {
+    "promptTokens": 17072,
+    "completionTokens": 3570,
+    "inputTokens": 17072,
+    "outputTokens": 3570,
+    "totalTokens": 20642
+  },
+  "latency_ms": 33112
+}
