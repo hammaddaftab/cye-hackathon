@@ -1,100 +1,58 @@
-# Problem Statement
-Existing recruitment tools are designed for company wide integration,
-and therefore have certain constraints such as
-intricate interfaces to target more people which leads to steeper learning 
-curves, introducing friction - ATS requirements, overhead costs for oneoff and independent users 
-> TODO: should we hint towards ABSTRACTION/TRANSPARENCY 
-issue as well in problem statement?
-
-
-## *THE HELL ARE WE DOING*:
-Approach -> `time = parsing + context + admin ops`,
-we must minimize the lateral two components
-
-
 # HireFlow
-HireFlow is an assistant, which any recruiter can integrate into his own
-workflow, with a simplistic interface and transparency to overcome the 
-trust issue with AI screening. It never assings terminal attributes but 
-instead the approach remains descriptive, therefore helping the 
-recruiter to swift through resumes while still having a bird-eye's view.
 
+**Live App:** [https://hireflow-cye.vercel.app/](https://hireflow-cye.vercel.app/)
 
+Hireflow is a resume screening assistant for independent recruiters and SMBs who hire without an intelligent ATS, as is the norm in Pakistan. It targets those who can not pay upfront. It follows a pay-on-compute approach rather than subscription plans targeting oneoff users and does not require a company wide migration for employers either. Recruiters upload resumes (PDF/DOCX/TXT); each is parsed once into a structured profile and matched against custom job requirements. 
 
+The output is deliberately not another black-box accept/reject score. A single score is built for ranking thousands of candidates from one shared pool—a job board—and is less suited to the few hundreds applicants an independent recruiter screens from their own scattered sources. Hireflow therefore shows every requirement with an evidence status—confirmed, ambiguous, contradicted, or not stated—backed by the literal resume quote. The recruiter makes the final call while still moving through the pool fast enough to screen hundreds of candidates without losing that agency.
+
+Unlike local incumbents such as Rozee, which only screens candidates already posted to its own database, Hireflow works on any resume a recruiter already has providing unbounded accessibility and no lock-in. Deterministic filters also show, instantly, how many candidates fall into each experience, salary, or city bracket before reading a single resume.
+
+---
+
+## Tech Stack
+
+- **Framework**: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS (Material Design 3 tokens)
+- **State**: Redux Toolkit
+- **Database & Storage**: PostgreSQL, Drizzle ORM, local disk storage with optional Vercel Blob sync
+- **AI Integration**: Vercel AI SDK (`@ai-sdk/google` with free-tier Google AI Studio Gemini models)
+
+---
+
+## Quick Start
+
+For full setup, Docker Postgres instructions, environment variables, and Vercel deployment steps, see [`/docs/LOCAL_SETUP.md`](/docs/LOCAL_SETUP.md).
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Create local Postgres database
+createdb hireflow
+
+# 3. Copy environment template and set DATABASE_URL
+# - Uses local disk storage automatically when BLOB_READ_WRITE_TOKEN is unset
+# - Free Google AI Studio key (LLM_PROVIDER=google, GOOGLE_GENERATIVE_AI_API_KEY) is only needed for live LLM parsing
+cp .env.example .env
+
+# 4. Run migrations and load offline seeded datasets (9 Go Backend + 30 NUST BSCS CVs)
+npm run db:reset
+
+# 5. Start the development server
+npm run dev
 ```
-Why are you targeting the users you are targeting?
-```
-If we had instead targeted those big companies then:
-* we would have to think harder than the incumbants
-(big corporations already in the market). We had to design
-the same thing but *better*.
-* we instead approached it from the market's pespective to curate the
-experience for those who currently don't have access to these features.
 
+Open `http://localhost:3000`. Seeded browsing, PDF viewing, deterministic filtering, and precomputed tournament exploration work with no API key.
 
+---
 
-```
-Can you elaborate your approach from a MARKET's PERSPECTIVE?
-```
-Yeah sure, **We charge the resources not the services.** 
+## Documentation
 
-Subscriptions plans works the 
-best for extensive usage or committed clients, or recurrent intermittent
-usage. We charge only for the cv's processed, which nurtures the 
-following benefits:
-* You don't have to pay for **availability**. There are no upfront charges
-or montly paid plans.
-* Every feature in our application remains fully accessible to every user.
-Nothing is gated behind a paywall.
-* Since the costs are minimal, 1$ per 1000 cv's, you can handle large amounts of data.
-
-### Comparative Analysis
-* locally established recruiting tools (rozee) function primarily as job advertising boards/resume repositories rather than workflow-centric recruiter utilities
-* while human resource management systems focus on statutory (mandated by law) compliance
-
-
-
-```
-How do you offer accessibility/utility to the recruiter? 
-```
-### We combine AI flexibility with dynamic UI
-> TODO: remane groups to something more appealing
-
-Example Scenario: The user makes groups among applicants. 
-Groups are a concept we define among many other to provde an ecosystem.
-Instead of manual keypresses, our AI would be capable enough to simualte every 
-control while keeping in context the user-specific data PLUS being able
-to have agency - GROUP CANDIDATES BY EXPERIENCE.
-
-### Closed Interface
-We provide a defined set of actions, not because we are against 
-flexibility, but because we don't want to have a separate docs on 
-*GETTING STARTED*. We believe the ui should be self-descriptive with
-those hovers and tooltips. This also helps expressing clearly the 
-capabilities of ai and its dynamic nature.
-
-
-### INTERNAL: Other Experimental-Ideas
-* We can go about introducing plugins, with a marketplace to install
-them. And set reward mechanism for top authors to encourage them, 
-and have unbounded extensibility in our application.
-* We can introduce a timeline, where every operation gets recorded
-be it rearrangement of cards in the overview or whatever,
-giving the user the ability to view every action ever 
-taken WHILE BEING ABLE TO REVERT TO A PREVIOUS STATE OR
-MUTATE A SPECIFIC INTERATION IN THE HISTORY.
-* Branches to let recruiter focus on one aspect at a time,
-maybe experience or skills or communation. The recruiter can
-then merge branches to find overlaps (candidates satisfying both criteria)
-
-
-* ? localization: university accreditations ... !important
-* ? informal recruitment: phone calls and whatsapp messaging - structured records + response time metrics + resume ingestion (through texts) + interview logistics (repeated deliberately) + fragmentation
-* explicit feedback for missing fields especially which require realtime exchange on wa, 
-and a button to dispatch them messages
-* ? candidate deduplication - research the usecase first :)
-* interview logistics
-* drag and drop (right after core utility - ingestion, query support etc)
-* show cost at the time of ingestion as "This will cost X"
-
-> items startings with ? needs research
+| Document | Description |
+|---|---|
+| [`/docs/LOCAL_SETUP.md`](/docs/LOCAL_SETUP.md) | Step-by-step local setup, PostgreSQL/Docker configuration, offline PDF serving, and cloud deployment |
+| [`/docs/IDEA_AND_RESEARCH.md`](/docs/IDEA_AND_RESEARCH.md) | Product thesis, Pakistan market positioning, and Top Candidates problem statement |
+| [`/docs/ARCHITECTURE.md`](/docs/ARCHITECTURE.md) | System architecture, ingestion pipeline, storage fallback, and deterministic evaluation layers |
+| [`/docs/DATA_INGRESS_FLOW.md`](/docs/DATA_INGRESS_FLOW.md) | Sequential upload and extraction flow |
+| [`/docs/research/README.md`](/docs/research/README.md) | Emergent candidate ranking benchmarks, positional bias audits, and reproduction commands |
+| [`/data/datasets/README.md`](/data/datasets/README.md) | 3-tier dataset provenance (`source/`, `snapshots/`, `derived/`) |
