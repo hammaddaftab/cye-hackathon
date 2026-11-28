@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  // Ensure postgres driver is treated as external on the server
-  serverExternalPackages: ["postgres"],
+  // Ensure server-only binary/PDF packages are treated as external on the server
+  serverExternalPackages: ["postgres", "unpdf"],
   // Optimize barrel exports to prevent traversing entire package trees
   experimental: {
     optimizePackageImports: [
