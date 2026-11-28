@@ -125,31 +125,22 @@ export function ReviewDeckControls({
           </div>
         )}
         {onToggleFilters && (
-          <div className="flex items-center gap-2 min-w-0">
-            <Button
-              variant="secondary"
-              size="sm"
-              onClick={onToggleFilters}
-              className={`h-8 px-3.5 gap-1.5 text-xs font-bold rounded-xl border-0 cursor-pointer transition-colors shrink-0 ${
-                hasActiveFilters
-                  ? "bg-amber-100 dark:bg-amber-950/80 text-amber-950 dark:text-amber-200 font-bold"
-                  : "bg-surface-container hover:bg-surface-container-high text-on-surface"
-              }`}
-              title="Toggle Queue Filters (Experience, Salary, Location, University)"
-            >
-              <Filter className="h-3.5 w-3.5 shrink-0" />
-              <span>
-                {activeFilterCount > 0 ? `Filters · ${activeFilterCount}` : "Filters"}
-              </span>
-            </Button>
-
-            {activeChips && activeChips.length > 0 && onClearAllFilters && (
-              <ActiveFilterChipBar
-                chips={activeChips}
-                onClearAll={onClearAllFilters}
-              />
-            )}
-          </div>
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={onToggleFilters}
+            className={`h-8 px-3.5 gap-1.5 text-xs font-bold rounded-xl border-0 cursor-pointer transition-colors shrink-0 ${
+              hasActiveFilters
+                ? "bg-amber-100 dark:bg-amber-950/80 text-amber-950 dark:text-amber-200 font-bold"
+                : "bg-surface-container hover:bg-surface-container-high text-on-surface"
+            }`}
+            title="Toggle Queue Filters (Experience, Salary, Location, University)"
+          >
+            <Filter className="h-3.5 w-3.5 shrink-0" />
+            <span>
+              {activeFilterCount > 0 ? `Filters · ${activeFilterCount}` : "Filters"}
+            </span>
+          </Button>
         )}
         {onToggleShortcuts && (
           <Button
@@ -193,6 +184,15 @@ export function ReviewDeckControls({
           <span>Focus Mode</span>
         </Button>
       </div>
+
+      {activeChips && activeChips.length > 0 && onClearAllFilters && (
+        <div className="w-full pt-2 border-t border-outline-variant/20 flex items-center min-w-0">
+          <ActiveFilterChipBar
+            chips={activeChips}
+            onClearAll={onClearAllFilters}
+          />
+        </div>
+      )}
     </div>
   );
 }

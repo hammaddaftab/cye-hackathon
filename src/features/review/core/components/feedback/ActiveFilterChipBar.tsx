@@ -40,33 +40,35 @@ export function ActiveFilterChipBar({
   const [popoverPos, setPopoverPos] = useState<{ top: number; left: number }>({ top: 0, left: 0 });
 
   const useIsomorphicLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
+  const hasChips = chips.length > 0;
 
   // Immediate layout measure of container to avoid any initial 0px flash
   useIsomorphicLayoutEffect(() => {
-    if (containerRef.current) {
-      const rect = containerRef.current.getBoundingClientRect();
-      if (rect.width > 0) {
-        setContainerWidth(Math.floor(rect.width));
-      }
+    if (!hasChips || !containerRef.current) return;
+    const rect = containerRef.current.getBoundingClientRect();
+    if (rect.width > 0) {
+      const nextWidth = Math.floor(rect.width);
+      setContainerWidth((prev) => (prev === nextWidth ? prev : nextWidth));
     }
-  }, []);
+  }, [hasChips]);
 
   // 1. Observe container width changes using ResizeObserver
   useEffect(() => {
     const el = containerRef.current;
-    if (!el || typeof ResizeObserver === "undefined") return;
+    if (!hasChips || !el || typeof ResizeObserver === "undefined") return;
 
     const observer = new ResizeObserver((entries) => {
       for (const entry of entries) {
         if (entry.contentRect && entry.contentRect.width > 0) {
-          setContainerWidth(Math.floor(entry.contentRect.width));
+          const nextWidth = Math.floor(entry.contentRect.width);
+          setContainerWidth((prev) => (prev === nextWidth ? prev : nextWidth));
         }
       }
     });
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [hasChips]);
 
   // 2. Measure chip widths once when chips list changes
   useIsomorphicLayoutEffect(() => {
@@ -266,8 +268,8 @@ export function ActiveFilterChipBar({
             data-measure-chip="true"
             className="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-0.5 rounded-full text-xs font-medium border"
           >
-            <span>{chip.label}</span>
-            <span className="h-3.5 w-3.5 ml-0.5" />
+            <span className="truncate max-w-[150px]">{chip.label}</span>
+            <span className="h-3.5 w-3.5 ml-0.5 shrink-0" />
           </span>
         ))}
         <button
